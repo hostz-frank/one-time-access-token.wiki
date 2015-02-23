@@ -1,1 +1,1 @@
-Zur Genese dieses Plugins gibt es viel Inline-Dokumentation in [diesem Issue](https://github.com/medizinmedien/allgemein#109)
+Zur Genese und Funktionsweise dieses Plugins gibt es viel Inline-Dokumentation in [diesem Issue](https://github.com/medizinmedien/allgemein/issues/109)
